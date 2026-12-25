@@ -10,6 +10,8 @@
 <img src="https://img.shields.io/badge/%E6%9C%AC%E5%9C%B0%20AI-%E6%97%A0%E5%AE%A1%E6%A0%B8-DB2777?style=for-the-badge">
 </p>
 
+### [HOOERLAB 专属主页](https://hooerlab.github.io/zemo-lab/)
+
 ### [zemo-lab](https://github.com/HOOERLAB/zemo-lab)
 
 <p align="center"><a href="https://github.com/HOOERLAB/zemo-lab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HOOERLAB&repo=zemo-lab&theme=tokyonight&hide_border=true" alt="zemo-lab"></a></p>

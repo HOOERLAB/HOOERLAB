@@ -1,3 +1,5 @@
+**中文** | [English](README.en.md)
+
 <p align="center"><img src="https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/assets/banner.png" alt="HOOERLAB" width="100%"></p>
 
 # HOOERLAB

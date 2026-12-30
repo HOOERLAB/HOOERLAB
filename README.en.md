@@ -10,7 +10,7 @@
 
 | Repository | What it is | Live catalog |
 |---|---|---|
-| [ai-zh-hub](https://github.com/HOOERLAB/ai-zh-hub) | AI Chinese skills live source · works across all platforms | [Open](https://hooerlab.github.io/ai-zh-hub/) |
+| [ai-zh-hub](https://github.com/HOOERLAB/ai-zh-hub) | AI Chinese skills live source · all platforms · 🇨🇳 Domestic AI channel covering 12 Chinese agent platforms (Doubao/Yuanbao/WorkBuddy/Qwen/DeepSeek/Kimi/Coze/Zhipu/Spark/MiniMax/StepFun) | [Open](https://hooerlab.github.io/ai-zh-hub/) |
 | [muse-zh-hub](https://github.com/HOOERLAB/muse-zh-hub) | Muse Chinese skills live source · the first of its kind in Chinese | [Open](https://hooerlab.github.io/muse-zh-hub/) |
 | [zemo-lab](https://github.com/HOOERLAB/zemo-lab) | Chinese sideloading live source · 505 apps | [Open](https://hooerlab.github.io/zemo-lab/) |
 | [local-ai-guide](https://github.com/HOOERLAB/local-ai-guide) | Local uncensored AI guide | [Open](https://hooerlab.github.io/local-ai-guide/) |

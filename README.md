@@ -16,7 +16,7 @@
 
 | 仓库 | 是什么 | 活目录 |
 |---|---|---|
-| [ai-zh-hub](https://github.com/HOOERLAB/ai-zh-hub) | AI 中文技能活源 · 全平台通吃 | [打开](https://hooerlab.github.io/ai-zh-hub/) |
+| [ai-zh-hub](https://github.com/HOOERLAB/ai-zh-hub) | AI 中文技能活源 · 全平台通吃 · 🇨🇳国产智能体频道12平台全覆盖（豆包/元宝/WorkBuddy/千问/DeepSeek/Kimi/Coze/智谱/星火/MiniMax/阶跃） | [打开](https://hooerlab.github.io/ai-zh-hub/) |
 | [muse-zh-hub](https://github.com/HOOERLAB/muse-zh-hub) | Muse 中文技能活源 · 中文第一家 | [打开](https://hooerlab.github.io/muse-zh-hub/) |
 | [zemo-lab](https://github.com/HOOERLAB/zemo-lab) | 中文自签活源 · 505 个 App | [打开](https://hooerlab.github.io/zemo-lab/) |
 | [local-ai-guide](https://github.com/HOOERLAB/local-ai-guide) | 本地无审核 AI 指南 | [打开](https://hooerlab.github.io/local-ai-guide/) |
